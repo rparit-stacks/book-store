@@ -4,7 +4,7 @@
 
 The API Gateway serves as the single entry point for all client requests to the BookStore microservices platform. Built using Spring Cloud Gateway, it handles routing, authentication, authorization, rate limiting, and other cross-cutting concerns.
 
-## Architecture
+## Architectur
 
 ### Components
 
